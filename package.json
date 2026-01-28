@@ -1,0 +1,25 @@
+{
+  "name": "tsmc-investment-report-platform",
+  "version": "1.0.0",
+  "description": "TSMC investment report generator using Gemini API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TAIA-Tech-Department-Open-Community/.github.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/TAIA-Tech-Department-Open-Community/.github/issues"
+  },
+  "homepage": "https://github.com/TAIA-Tech-Department-Open-Community/.github#readme",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1"
+  }
+}
